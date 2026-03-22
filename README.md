@@ -2,7 +2,7 @@
 
 # Stephen Borst
 
-**Building Nexus Trading Labs** — a DeFi & crypto trading platform engineered for serious traders.
+**Building Nexus Trading Labs** — a DeFi & crypto trading platform.
 
 [![Website](https://img.shields.io/badge/nexustradinglabs.com-000000?style=flat&logo=google-chrome&logoColor=white)](https://nexustradinglabs.com)
 [![Twitter](https://img.shields.io/badge/@NexusTradingLabs-000000?style=flat&logo=x&logoColor=white)](https://twitter.com)
