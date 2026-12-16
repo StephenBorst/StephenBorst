@@ -16,7 +16,7 @@
 
 ## What I'm Building
 
-**[Nexus Trading Labs](https://trade.nexustradinglabs.com)** — a non-custodial perpetuals terminal (90+ markets, powered by Orderly Network) built on one idea: trading edge you can *prove*, not just claim.
+**[Nexus Trading Labs](https://trade.nexustradinglabs.com)** — a non-custodial perpetuals terminal (1400+ markets, powered by Orderly Network) built on one idea: trading edge you can *prove*, not just claim.
 
 Most apps just let you trade. Nexus turns every position into a process:
 
