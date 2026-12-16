@@ -1,8 +1,8 @@
 <div align="center">
 
-# Stephen Borst
+# stephen borst
 
-**Building [Nexus Trading Labs](https://trade.nexustradinglabs.com)** — the trading terminal that makes you a better trader.
+**Building [Nexus Trading Labs](https://trade.nexustradinglabs.com)** — Plan it. Run it. Prove it. 
 
 [![App](https://img.shields.io/badge/trade.nexustradinglabs.com-000000?style=flat&logo=google-chrome&logoColor=white)](https://trade.nexustradinglabs.com)
 [![Landing](https://img.shields.io/badge/nexustradinglabs.com-000000?style=flat&logo=cloudflare&logoColor=white)](https://nexustradinglabs.com)
