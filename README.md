@@ -17,12 +17,12 @@ a non-custodial perpetual & spot terminal testing strategies in the open.
 
 strategies run on paper in public and the full record stays up, losing ones included. anyone can copy or fork a strategy to paper, or dry-run it against live order books. nothing touches real money until the record earns it and i flip it on by hand.
 
-- **Trade:** Simple and Pro tickets on Orderly Network. chart trading, funding in plain English, typed leverage, stops and take profits you can set or move anytime.
+- **Trade:** Simple and Pro tickets on Orderly Network. chart trading, funding in plain English, typed leverage, stops and take profits you can set or move anytime, plus spot swaps.
 - **Lab:** every strategy open to test. fork one to paper, dry-run it on live books, see what it's holding, read the calls.
 - **Proof:** the public record, running or stopped, up or down. just the numbers.
 - **Agent:** autonomous execution with order-only keys (can't withdraw), daily loss caps, one-tap kill switch, and plain-English logs.
 
-also in the terminal: spot swaps, Arena, Ranks, X-Ray, a macro calendar with actual prints, and price alerts.
+also in the terminal: Arena, Ranks, X-Ray, a macro calendar with actual prints, and price alerts.
 
 ---
 
